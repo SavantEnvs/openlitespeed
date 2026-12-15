@@ -1,0 +1,6 @@
+OPTIONS * HTTP/1.1
+Host: a
+Upgrade: h2c
+HTTP2-Settings: AAMAAABkAARAAAAAAAIAAAAA
+Connection: Upgrade, HTTP2-Settings
+

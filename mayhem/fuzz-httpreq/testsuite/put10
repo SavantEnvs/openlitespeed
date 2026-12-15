@@ -1,0 +1,5 @@
+PUT /dav/file.txt HTTP/1.0
+Host: b
+Content-Length: 5
+Authorization: Basic dXNlcjpwYXNz
+

@@ -1,0 +1,2 @@
+<!--#if expr="(${a} = b) || !(${c} >= d)" --><!--#if expr="v" -->n<!--#endif --><!--#endif -->
+<!--#exec cmd="ls" --><!--#exec cgi="/cgi-bin/x" -->

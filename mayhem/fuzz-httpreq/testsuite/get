@@ -1,0 +1,10 @@
+GET /index.php?a=b&c=%2Fd HTTP/1.1
+Host: www.example.com:8088
+User-Agent: curl/8.0
+Accept: */*
+Accept-Encoding: gzip, deflate, br
+Cookie: a=b; c=d
+Range: bytes=0-99
+If-Modified-Since: Sat, 29 Oct 1994 19:43:31 GMT
+Connection: keep-alive
+

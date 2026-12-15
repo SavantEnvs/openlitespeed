@@ -1,0 +1,10 @@
+RewriteEngine on
+RewriteCond %{HTTPS} off [OR]
+RewriteCond %{QUERY_STRING} (^|&)id=([0-9]+) [NC]
+RewriteRule ^/?shop/(.+)$ /cart.php?item=$1&id=%2 [QSA,NE,E=CACHE:1,CO=seen:1:.example.com:60:/,T=text/html,PT]
+RewriteCond expr "%{HTTP_USER_AGENT} =~ /bot/"
+RewriteRule ^ - [F]
+RewriteRule ^old$ new [R=302,L,NC]
+<IfModule mod_headers.c>
+Header set X-Test 1
+</IfModule>

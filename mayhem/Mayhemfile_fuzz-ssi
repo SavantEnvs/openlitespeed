@@ -1,0 +1,11 @@
+project: savantenvs/openlitespeed
+target: fuzz-ssi
+
+cmds:
+  - cmd: /mayhem/fuzz_ssi
+    libfuzzer: true
+    timeout: 5
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-ssi/testsuite

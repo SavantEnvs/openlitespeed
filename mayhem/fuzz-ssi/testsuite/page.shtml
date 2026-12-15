@@ -1,0 +1,9 @@
+<html><body>
+<!--#config timefmt="%Y-%m-%d" sizefmt="abbrev" errmsg="oops" -->
+<!--#set var="name" value="${DOCUMENT_NAME}_x" -->
+<!--#echo var="DATE_LOCAL" encoding="entity" -->
+<!--#if expr="$name = /^index/ && ${QUERY_STRING} != \"a\"" -->yes<!--#elif expr="-A /x" -->maybe<!--#else -->no<!--#endif -->
+<!--#include virtual="/footer.html" -->
+<!--#fsize file="a.txt" --><!--#flastmod virtual="/" -->
+<!--#printenv -->
+</body></html>

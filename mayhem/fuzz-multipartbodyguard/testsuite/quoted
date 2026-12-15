@@ -1,0 +1,6 @@
+multipart/form-data; boundary="q b"
+…--q b
+Content-Disposition: form-data; name="x"
+
+1
+--q b--

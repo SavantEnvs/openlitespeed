@@ -1,0 +1,11 @@
+project: savantenvs/openlitespeed
+target: fuzz-httpreq
+
+cmds:
+  - cmd: /mayhem/fuzz_httpreq
+    libfuzzer: true
+    timeout: 5
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-httpreq/testsuite

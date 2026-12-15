@@ -1,0 +1,6 @@
+POST /form.php?x=1&y=%41%42&z HTTP/1.1
+Host: example.com
+Content-Type: application/x-www-form-urlencoded
+Content-Length: 27
+
+name=John+Doe&age=42&e=%2F&

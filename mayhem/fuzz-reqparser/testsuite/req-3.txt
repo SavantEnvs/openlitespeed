@@ -1,0 +1,3 @@
+GET /search?a=1&b=two&c=%E4%BD%A0&d[]=x&d[]=y HTTP/1.1
+Host: h
+
